@@ -69,7 +69,25 @@ const ImageSlider = () => {
                     innovation and meaningful initiatives.
                 </p>
 
-                <button className="hero-button">
+                <button
+                    type="button"
+                    className="hero-button"
+                    onClick={() => {
+                        const section = document.getElementById("vision-mission");
+                        const navbarHeight =
+                            document.querySelector(".navbar")?.offsetHeight || 0;
+
+                        if (section) {
+                            window.scrollTo({
+                                top: section.getBoundingClientRect().top
+                                    + window.scrollY
+                                    - navbarHeight
+                                    - 20,
+                                behavior: "smooth",
+                            });
+                        }
+                    }}
+                >
                     Explore More
                 </button>
             </div>

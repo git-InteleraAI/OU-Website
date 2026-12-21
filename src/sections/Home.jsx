@@ -5,9 +5,9 @@ const Home = () => {
     <section id="home" className="home-section">
       <ImageSlider />
 
-      <div className="quick-info-wrapper">
+      <div id="vision-mission" className="quick-info-wrapper">
         <div className="quick-info-card">
-          
+
           <div className="quick-info-content">
             <h3>Our Vision</h3>
 
@@ -22,7 +22,7 @@ const Home = () => {
         </div>
 
         <div className="quick-info-card featured">
-      
+
           <div className="quick-info-content">
             <h3>Our Mission</h3>
 
