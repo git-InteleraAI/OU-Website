@@ -77,14 +77,14 @@ const Navbar = () => {
           Opportunities
         </NavLink>
 
-        <NavLink
+        {/* <NavLink
           to="/gallery"
           className={({ isActive }) =>
             isActive ? "nav-link active" : "nav-link"
           }
         >
           Gallery
-        </NavLink>
+        </NavLink> */}
 
         <NavLink
           to="/grievance-redressal"
